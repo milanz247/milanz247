@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/midnight-aurora.svg" width="100%" alt="Milan Madusanka — TechOps Engineer and Software Developer"/>
+  <img src="./assets/technology-illustration.svg" width="100%" alt="Milan Madusanka — TechOps Engineer and Software Developer"/>
 </p>
 
 <p align="center">
