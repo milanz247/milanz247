@@ -89,6 +89,12 @@ Encrypted, bilingual AI memory management.
 
 </details>
 
+### Satahan.wiki
+
+**[Satahan.wiki ↗](https://satahan.wiki)** — A static-first Sinhala knowledge publication with automated Markdown publishing, interactive educational tools and serverless audience engagement.
+
+`Next.js` · `TypeScript` · `GitHub Actions`
+
 ## 04 / Beyond the code
 
 I share notes on Linux, infrastructure, software engineering and Go.
